@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Audrey Rentz - Data Science Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
   repo-url: https://github.com/username/username.github.io
@@ -10,10 +10,10 @@ website:
 
   page-footer: 
     border: true
-    left: "Your_Name 2024©"
+    left: "Audrey 2024©"
     right: 
       - icon: linkedin
-        href: Your_LinkedIn_URL
+        href: www.linkedin.com/in/audrey-rentz-3a2648285
 
   navbar:
     background: primary
@@ -175,9 +175,10 @@ website:
   
 format:  
   html:
+    respect-user-color-scheme: true
     theme: #see this link to customize the theme with css (https://quarto.org/docs/output-formats/html-themes.html#dark-mode)
-      light: flatly # more themes can be found [here](https://quarto.org/docs/output-formats/html-themes.html)
-      dark: darkly
+      light: united # more themes can be found [here](https://quarto.org/docs/output-formats/html-themes.html)
+      dark: slate
       #light: cosmo
       #dark: [cosmo, theme-dark.scss]
     css: styles.css
